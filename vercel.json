@@ -1,5 +1,5 @@
 {
-  "rewrites": [
-    { "source": "/messages", "destination": "/messages.html" }
+  "redirects": [
+    { "source": "/messages", "destination": "/", "permanent": true }
   ]
 }
